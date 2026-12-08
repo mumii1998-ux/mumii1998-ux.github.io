@@ -369,3 +369,16 @@ html[data-theme="dark"] .form-status.err { color: #ff8a8e; }
   .fline { min-height: 1.3em; } .sign { height: 2em; }
   a { color: #000 !important; text-decoration: none; }
 }
+
+
+/* ===== Einsatzgebiet, Unterseiten-Links, Call-to-Action (Dezember 2026) ===== */
+.areas { max-width: 1020px; margin: 0 auto; display: grid; gap: 26px; }
+.areas h3 { font-size: 1.05rem; margin: 0 0 12px; }
+.areas .chips li { font-size: .92rem; padding: 7px 13px; }
+.sub-links { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 36px; }
+.cta-box { max-width: 1020px; margin: 0 auto; text-align: center; padding: clamp(28px, 5vw, 52px); border-radius: var(--radius); background: var(--surface); border: 1px solid var(--line); box-shadow: var(--shadow-md); }
+.cta-box h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.cta-box p { color: var(--muted); max-width: 36em; margin-inline: auto; }
+.cta-box .cta-row { justify-content: center; margin-top: 22px; }
+.prose-card .faq-inline { margin-top: 1.5em; }
+@media print { .areas, .sub-links, .cta-box { display: none !important; } }
